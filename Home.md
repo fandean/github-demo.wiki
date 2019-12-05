@@ -3,6 +3,7 @@ Welcome to the github-demo wiki!
 Wiki必须要有一个Home页。
 
 ## GitHub资源
+GitHub 上有一个 Awesome - XXX 系列的资源整理 ![](https://camo.githubusercontent.com/13c4e50d88df7178ae1882a203ed57b641674f94/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667)
 
 - [github/gitignore: A collection of useful .gitignore templates](https://github.com/github/gitignore) 
 - [github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.zh-cn.md) GitHub秘籍
@@ -26,6 +27,6 @@ Wiki必须要有一个Home页。
 - [BigData-Notes](https://github.com/heibaiying/BigData-Notes): 大数据入门指南
 - [GitHub-Chinese-Top-Charts](https://github.com/kon9chunkit/GitHub-Chinese-Top-Charts): GitHub中文排行榜
 
-GitHub 上有一个 Awesome - XXX 系列的资源整理 ![](https://camo.githubusercontent.com/13c4e50d88df7178ae1882a203ed57b641674f94/68747470733a2f2f63646e2e7261776769742e636f6d2f73696e647265736f726875732f617765736f6d652f643733303566333864323966656437386661383536353265336136336531353464643865383832392f6d656469612f62616467652e737667)。
+
 
 [Git最佳实践](https://gist.github.com/fandean/ca29cd2f326f66c659951d7ab356cefb)
