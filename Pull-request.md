@@ -19,7 +19,7 @@ Pull request 简称 pr
 - 提交一些修改来改进项目（如果源版本库有更新，则还需要）
   - 将源版本库添加为一个远端，并命名为“upstream”（上游）：`git remote add upstream https://xxx`
   - 从远端抓取最新的内容 ：`git fetch upstream`
-  - 将主分支的内容合并到你的新分支中 ：`git merge upstream/master`
+  - 将主分支的内容合并到你的新分支中(当前位于新分支) ：`git merge upstream/master`
   - 修复产生的冲突，并提交: `git commit`
   - 再推送回同一个分支 ：`git push origin pr-patch-1`
 
